@@ -1,61 +1,44 @@
-# GETIIT — Website
+# GETIIT Website
 
-Marketing website for **GETIIT** ("Global Electronic Transformation & Innovative
-Information Technology"), a Bengaluru-based IT consulting & services company
-specializing in the **education sector**.
+Marketing website for **GETIIT** ("Global Electronic Transformation & Innovative Information Technology"), a Bengaluru-based IT consulting and services company focused on the education sector.
 
-The site is delivered as **two implementations** of the same product concept,
-built to the theme **"Enabling Transformation."**
+This repository contains the full site plus two implementation paths for the same content and design system.
 
-```
-.
-├── brand/            Canonical brand assets (logos + SVG flame mark)
-├── content/          Copy deck, design research & logo-usage notes
-├── docs/             Original source material (business plan PDF + raw logos)
-├── landing/          Root landing page linking to both builds (for deploy)
-├── html-refined/     Variant 1 — hand-built HTML + CSS
-├── react-version/    Variant 2 — React + plain CSS (Vite, multi-page)
-└── .github/workflows/deploy.yml   GitHub Pages deployment (both builds)
+## What is in here
+
+```text
+brand/         Canonical brand assets and logo files
+content/       Copy deck, design research, and logo usage notes
+docs/          Source material and original brand files
+landing/       Simple entry page that links to both builds
+html-refined/  Static HTML + CSS implementation
+react-version/ React + Vite implementation
+.github/       GitHub Actions deployment workflow
 ```
 
-## The two variants
+## Site variants
 
-| | `html-refined/` | `react-version/` |
-|---|---|---|
-| Stack | Semantic HTML5, plain CSS, tiny vanilla JS | React + Vite, plain CSS (no Tailwind) |
-| Shape | Single-page, anchor nav | Multi-page routes + components |
-| Purpose | Fast, zero-build, host anywhere | Extensible product site |
+| Variant | Stack | Notes |
+| --- | --- | --- |
+| `html-refined/` | Semantic HTML, plain CSS, tiny vanilla JS | Fast static build that can be hosted anywhere |
+| `react-version/` | React, Vite, plain CSS | Multi-page app with reusable components |
 
-Both builds share one design system (blue flame gradient, Plus Jakarta Sans +
-Fraunces, light + dark) and the same information architecture.
+Both variants share the same branding, content, and design tokens.
 
-## Running locally
+## Local use
 
-- **HTML:** open `html-refined/index.html` in a browser, or serve the folder
-  with any static server. No build step.
-- **React:** `cd react-version && npm install && npm run dev` (see
-  `react-version/README.md`).
-
-## Deployment — GitHub Pages (both builds)
-
-Pushing to `main`/`master` runs `.github/workflows/deploy.yml`, which builds the
-React app and publishes a single Pages site with both builds as subpaths:
-
-- `https://<user>.github.io/<repo>/`               → landing page
-- `https://<user>.github.io/<repo>/html-refined/`  → HTML build
-- `https://<user>.github.io/<repo>/react/`         → React app
-
-The workflow derives the React `base` path from the repo name automatically —
-nothing to hand-edit. **One-time setup:** in the repo, go to
-**Settings → Pages → Build and deployment → Source → “GitHub Actions.”**
-
-The React app uses `HashRouter`, so its deep links (e.g. `/react/#/approach`)
-work on Pages without server rewrites.
+- `landing/index.html` can be opened directly in a browser.
+- `html-refined/` can be served as a static site.
+- `react-version/` has its own README with setup and run instructions.
 
 ## Design notes
 
-- Content is compressed from a 71-page business plan into what a visitor needs;
-  enterprise-catalog filler was intentionally left out. See `content/`.
-- No Tailwind, no external UI frameworks, no external font/CDN requests — fonts
-  are self-hosted. CSS is token-driven and modular so the look changes from one
-  place (`tokens.css`).
+- Fonts are self-hosted in the repo.
+- Styling is hand-written CSS, not a UI framework.
+- Copy is condensed from the source material so the site stays focused on the business story and services.
+
+## Deployment
+
+The repository is set up for GitHub Pages via the workflow in `.github/workflows/deploy.yml`.
+Pushing to the default branch publishes the site assets to the configured Pages destination.
+
