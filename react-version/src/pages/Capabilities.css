@@ -1,2 +1,0 @@
-.cap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-5); }
-@media (max-width: 760px) { .cap-grid { grid-template-columns: 1fr; } }
