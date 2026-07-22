@@ -1,0 +1,60 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: react-version/package-lock.json
+
+      # Build the React app for the /<repo>/react/ subpath.
+      # VITE_BASE is derived from the repo name automatically — nothing to edit.
+      - name: Build React
+        working-directory: react-version
+        env:
+          VITE_BASE: /${{ github.event.repository.name }}/react/
+        run: |
+          npm ci
+          npm run build
+
+      - name: Assemble site (landing + both variants)
+        run: |
+          mkdir -p _site/html-refined _site/react
+          cp -r html-refined/*  _site/html-refined/
+          cp -r react-version/dist/* _site/react/
+          cp landing/index.html _site/index.html
+          cp brand/flame-mark.svg _site/flame-mark.svg
+          touch _site/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

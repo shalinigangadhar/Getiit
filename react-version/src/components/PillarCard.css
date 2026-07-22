@@ -1,0 +1,24 @@
+.pillar-card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md);
+  padding: var(--s-5);
+  transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.pillar-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, var(--color-primary) 30%, var(--line)); }
+.pillar-card h3 { margin: var(--s-4) 0 var(--s-2); font-size: var(--fs-md); }
+.pillar-card p { font-size: var(--fs-sm); color: var(--ink-500); }
+.pillar-card--expanded { padding: var(--s-6); }
+.pillar-card--expanded h3 { font-size: var(--fs-lg); }
+.pillar-card--expanded p { font-size: var(--fs-base); }
+
+.pillar-card__icon {
+  width: 46px; height: 46px; border-radius: var(--r-sm); background: var(--surface-3);
+  display: grid; place-items: center; position: relative;
+}
+.pillar-card__icon::before {
+  content: ""; width: 22px; height: 22px; background: var(--color-primary);
+  -webkit-mask: var(--icon) center/contain no-repeat; mask: var(--icon) center/contain no-repeat;
+}
+.pillar-card__icon[data-icon="apps"]     { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z'/%3E%3C/svg%3E"); }
+.pillar-card__icon[data-icon="analytics"]{ --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M4 20V10h4v10zm6 0V4h4v16zm6 0v-7h4v7z'/%3E%3C/svg%3E"); }
+.pillar-card__icon[data-icon="cloud"]    { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M6.5 19a4.5 4.5 0 0 1-.5-8.97 6 6 0 0 1 11.66 1.2A3.75 3.75 0 0 1 17.5 19z'/%3E%3C/svg%3E"); }
+.pillar-card__icon[data-icon="mobile"]   { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2m5 17a1 1 0 1 0 0 2 1 1 0 0 0 0-2'/%3E%3C/svg%3E"); }

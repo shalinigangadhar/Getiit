@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GETIIT — Enabling transformation through technology</title>
+  <meta name="description" content="GETIIT is an IT consultancy specialising in the education sector — business applications, analytics, cloud and mobile solutions that work together." />
+
+  <!-- Social / Open Graph (uses the on-white lockup) -->
+  <meta property="og:title" content="GETIIT — Enabling transformation through technology" />
+  <meta property="og:description" content="IT consulting for education and enterprise. Business applications, analytics, cloud and mobile — delivered your way." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo-social.png" />
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('getiit-theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/flame-mark.svg" />
+  <link rel="preload" href="assets/fonts/PlusJakartaSans-var.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= Header ================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="GETIIT home">
+        <img class="brand__mark" src="assets/flame-mark.svg" alt="" width="28" height="45" />
+        <span class="brand__name">GET<span class="brand__name-accent">IIT</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#what">What we do</a>
+        <a href="#who">Who we serve</a>
+        <a href="#how">How we work</a>
+        <a href="#why">Why GETIIT</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <span class="theme-toggle__icon" aria-hidden="true"></span>
+        </button>
+        <a class="btn btn--primary btn--sm" href="#contact">Talk to us</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= Hero ================= -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">IT consulting for education &amp; enterprise</p>
+          <h1 class="hero__title">Enabling transformation — from the classroom to the enterprise.</h1>
+          <p class="hero__lead">
+            GETIIT helps universities, colleges and growing organisations replace
+            disconnected systems with business applications, analytics, cloud and
+            mobile solutions that actually work together.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contact">Talk to us</a>
+            <a class="btn btn--ghost" href="#what">See what we do</a>
+          </div>
+          <ul class="hero__support">
+            <li>Vendor-neutral advice</li>
+            <li>Collaborative delivery</li>
+            <li>ISO&nbsp;9001 quality</li>
+          </ul>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__flame-ring">
+            <img src="assets/logo-icon.png" alt="" class="hero__flame" width="230" height="440" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Trust strip ================= -->
+    <section class="trust" aria-label="At a glance">
+      <div class="container trust__grid">
+        <div class="trust__item"><strong>Since 2007</strong><span>Working in IT services</span></div>
+        <div class="trust__item"><strong>Education-first</strong><span>Sector specialists</span></div>
+        <div class="trust__item"><strong>Onshore–offshore</strong><span>Flexible delivery</span></div>
+        <div class="trust__item"><strong>ISO 9001</strong><span>Quality practices</span></div>
+      </div>
+    </section>
+
+    <!-- ================= What we do ================= -->
+    <section class="section" id="what">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow">What we do</p>
+            <h2>Technology that connects how you teach and how you run.</h2>
+          </div>
+          <p class="section-head__aside">
+            We start with education, then bring the same four capabilities to any
+            organisation ready to modernise.
+          </p>
+        </header>
+
+        <!-- Featured education card -->
+        <article class="feature-card reveal">
+          <div class="feature-card__body">
+            <p class="eyebrow eyebrow--on-dark">Our specialisation</p>
+            <h3>Education technology</h3>
+            <p>A connected platform for how institutions teach, enrol and operate —
+              built for higher, professional, vocational and technical education.</p>
+          </div>
+          <ul class="feature-card__list">
+            <li>E-learning &amp; live streaming</li>
+            <li>Digital library &amp; asset management</li>
+            <li>Assessment &amp; attendance management</li>
+            <li>Online qualifications</li>
+            <li>Real-time reporting &amp; dashboards</li>
+            <li>Campus network &amp; learning resources</li>
+          </ul>
+        </article>
+
+        <!-- Four pillars -->
+        <div class="pillar-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" data-icon="apps" aria-hidden="true"></div>
+            <h3>Business Applications</h3>
+            <p>Run finance, people, supply chain and operations on connected systems
+              instead of silos.</p>
+          </article>
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" data-icon="analytics" aria-hidden="true"></div>
+            <h3>Analytics</h3>
+            <p>Turn operational data into decisions with reporting, business
+              intelligence and performance dashboards.</p>
+          </article>
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" data-icon="cloud" aria-hidden="true"></div>
+            <h3>Cloud</h3>
+            <p>Move applications and infrastructure to the cloud with SaaS, managed
+              platforms and virtualisation — no large upfront investment.</p>
+          </article>
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" data-icon="mobile" aria-hidden="true"></div>
+            <h3>Mobile</h3>
+            <p>Put services in people's hands with mobile apps, managed mobility and
+              secure device management.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Who we serve ================= -->
+    <section class="section section--alt" id="who">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Who we serve</p>
+          <h2>Education first — and every sector that learns from it.</h2>
+        </header>
+
+        <div class="who-grid">
+          <div class="who-primary reveal">
+            <h3>Six education domains</h3>
+            <ul class="tag-list tag-list--primary">
+              <li>Higher Education</li>
+              <li>Professional Education</li>
+              <li>Vocational Education</li>
+              <li>Technical Education</li>
+              <li>Not-for-profits</li>
+              <li>Smart education in government</li>
+            </ul>
+          </div>
+          <div class="who-secondary reveal">
+            <h3>Beyond education</h3>
+            <ul class="tag-list">
+              <li>Automotive</li>
+              <li>Distribution</li>
+              <li>Energy, Utilities &amp; Chemicals</li>
+              <li>Financial Services</li>
+              <li>Health Care</li>
+              <li>Life Sciences</li>
+              <li>Manufacturing</li>
+              <li>Public Sector</li>
+              <li>Retail</li>
+              <li>Telecom, Media &amp; Entertainment</li>
+            </ul>
+            <p class="who-note">Automotive delivery experience includes work referenced with Continental and MRF.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= How we work ================= -->
+    <section class="section" id="how">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">How we work</p>
+          <h2>Collaborative by default. Flexible by design.</h2>
+          <p class="section-head__lead">
+            "Working together" isn't a slogan for us — we listen before we propose,
+            and we structure engagements around your budget and goals.
+          </p>
+        </header>
+
+        <!-- Approach steps -->
+        <ol class="steps reveal">
+          <li class="step">
+            <span class="step__num">01</span>
+            <h3>Listen</h3>
+            <p>Understand your situation and priorities before suggesting anything.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">02</span>
+            <h3>Design</h3>
+            <p>Blueprint a solution mapped to realistic, agreed goals.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">03</span>
+            <h3>Build &amp; implement</h3>
+            <p>Deliver with best practices and ISO 9001 quality control.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">04</span>
+            <h3>Optimise &amp; manage</h3>
+            <p>Support the full lifecycle of your applications.</p>
+          </li>
+        </ol>
+
+        <div class="how-split">
+          <!-- Engagement models -->
+          <div class="panel reveal">
+            <h3>Engagement models</h3>
+            <p class="panel__sub">Flexible ways to work together.</p>
+            <ul class="tag-list">
+              <li>Onsite–Offshore</li>
+              <li>Fixed Price</li>
+              <li>Time &amp; Material</li>
+              <li>Offshore Dedicated Development Centre</li>
+              <li>Global Resourcing</li>
+              <li>SaaS Infrastructure</li>
+              <li>Virtual Development Centre</li>
+              <li>Build-Operate-Transfer</li>
+            </ul>
+          </div>
+
+          <!-- Pricing philosophy -->
+          <div class="panel panel--accent reveal">
+            <h3>Pricing you can predict</h3>
+            <ul class="check-list">
+              <li>Flat fees for core consulting &amp; advisory — not just hourly billing.</li>
+              <li>Rates kept below the market average.</li>
+              <li>Discounts for startups, non-profits, cooperatives and small social enterprises.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Why GETIIT ================= -->
+    <section class="section section--alt" id="why">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Why GETIIT</p>
+          <h2>We measure ourselves by your results — not by hours billed.</h2>
+        </header>
+
+        <div class="why-grid">
+          <article class="why-item reveal">
+            <h3>Education domain depth</h3>
+            <p>Teams devoted to the real challenges of the education sector.</p>
+          </article>
+          <article class="why-item reveal">
+            <h3>Vendor-neutral</h3>
+            <p>Independent of software editors and hardware makers — so advice serves you, not a licence.</p>
+          </article>
+          <article class="why-item reveal">
+            <h3>Flexible global delivery</h3>
+            <p>Eight engagement models, onshore and offshore, sized to your project.</p>
+          </article>
+          <article class="why-item reveal">
+            <h3>Predictable, fair pricing</h3>
+            <p>Flat fees, below-market rates and discounts for smaller organisations.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= Purpose (editorial pull-quote) ================= -->
+    <section class="section purpose">
+      <div class="container purpose__inner reveal">
+        <span class="purpose__rule" aria-hidden="true"></span>
+        <p class="eyebrow">Our purpose</p>
+        <blockquote class="pullquote">
+          We enable clients to <em>transform and perform</em> through technology —
+          giving them the freedom to achieve superior results.
+        </blockquote>
+        <p class="purpose__labels">Enabling Freedom &middot; Enabling Transformation</p>
+      </div>
+    </section>
+
+    <!-- ================= Contact ================= -->
+    <section class="section section--spacious" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-intro reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Start a conversation.</h2>
+          <p>Tell us about your institution or organisation and what you're trying to
+            change. We'll suggest a realistic path — no obligation.</p>
+
+          <ul class="contact-details">
+            <li>
+              <span class="contact-details__label">Email</span>
+              <a href="mailto:info@getiit.in">info@getiit.in</a>
+            </li>
+            <li>
+              <span class="contact-details__label">Phone</span>
+              <a href="tel:+919483113333">+91 94831 13333</a>
+            </li>
+            <li>
+              <span class="contact-details__label">Office</span>
+              <span>Judicial Layout, Bengaluru 560076, India</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="org">Organisation</label>
+            <input type="text" id="org" name="org" autocomplete="organization" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="sector">Sector</label>
+            <select id="sector" name="sector">
+              <option value="">Select…</option>
+              <option>Higher Education</option>
+              <option>Professional, Vocational or Technical Education</option>
+              <option>Government or Non-profit</option>
+              <option>Other enterprise</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="message">What are you trying to change?</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <div class="field--full form-footer">
+            <button type="submit" class="btn btn--primary">Send message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Footer ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-lockup.png" alt="GETIIT" class="footer-logo" width="150" height="128" />
+        <p class="footer-fullname">Global Electronic Transformation &amp; Innovative Information Technology</p>
+        <p class="footer-tagline">Enabling Freedom &middot; Enabling Transformation</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer">
+        <h4>Explore</h4>
+        <a href="#what">What we do</a>
+        <a href="#who">Who we serve</a>
+        <a href="#how">How we work</a>
+        <a href="#why">Why GETIIT</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-contact">
+        <h4>Get in touch</h4>
+        <a href="mailto:info@getiit.in">info@getiit.in</a>
+        <a href="tel:+919483113333">+91 94831 13333</a>
+        <span>Judicial Layout, Bengaluru 560076, India</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> GETIIT. All rights reserved.</p>
+      <p>www.getiit.in</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

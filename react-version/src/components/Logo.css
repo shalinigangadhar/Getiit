@@ -1,0 +1,4 @@
+.logo { display: inline-flex; align-items: center; gap: var(--s-3); font-weight: var(--fw-extra); }
+.logo__mark { flex: none; }
+.logo__name { font-size: var(--fs-lg); letter-spacing: -0.02em; color: var(--ink-900); }
+.logo__accent { color: var(--color-primary); }
